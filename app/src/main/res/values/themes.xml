@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Pendape" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F97316</item>
+        <item name="android:statusBarColor">#F97316</item>
+        <item name="android:navigationBarColor">#F97316</item>
+    </style>
+</resources>
